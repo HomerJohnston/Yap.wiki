@@ -5,7 +5,9 @@ Yap requires a way to interface with your game. This is preferably achieved by a
 
 On BeginPlay, Yap creates an instance of your specified Conversation Broker class. Then when things happen in a Flow Graph, such as a `Start Conversation` or `Dialogue` node running, it executes appropriate functions on the Conversation Broker. 
 
-You are responsible to make the above functions actually do things in your game. What you do is completely up to you; Yap is an agnostic system which is simply running, emitting and receiving events.
+You are responsible to make the below functions actually do things in your game. What you do is completely up to you; Yap is an agnostic system which is simply running, emitting and receiving events.
+
+Conversation brokers can be coded in either C++ or Blueprint. Blueprint nodes are shown below.
 
 ---
 ### OnConversationBegins
