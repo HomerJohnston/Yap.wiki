@@ -1,4 +1,3 @@
-# Conversation Broker
 Yap requires a way to interface with your game. This is preferably achieved by a "Conversation Broker" which you can code to spawn and populate your game's UI. To use a Conversation Broker, create a class (or blueprint) inheriting from `UYapConversationBrokerBase` and override its functions.
 
 > [!Note]
