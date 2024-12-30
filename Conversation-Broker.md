@@ -1,13 +1,13 @@
-Yap requires a way to interface with your game. This is preferably achieved by a "Conversation Broker" which you can code to spawn and populate your game's UI. To use a Conversation Broker, create a class (or blueprint) inheriting from `UYapConversationBrokerBase` and override its functions.
+Yap needs something to interact with your game. The most simple option is to create a "Conversation Broker" class that runs your game's dialogue UI. To do this, create a class (or blueprint) inheriting from `UYapConversationBrokerBase` and override its functions.
 
 > [!Note]
 > _You need to assign your Conversation Broker class within Project Settings (Yap category) in order for Yap to use it._
 
-On BeginPlay, Yap creates an instance of your specified Conversation Broker class. Then when things happen in a Flow Graph, such as a `Start Conversation` or `Dialogue` node running, it executes appropriate functions on the Conversation Broker. 
+On BeginPlay, Yap will automatically create and manage an instance of your specified Conversation Broker class. Then, when Yap nodes execute in a Flow Graph, Yap will execute appropriate functions on the Conversation Broker.
 
-You are responsible to make the below functions actually do things in your game. What you do is completely up to you; Yap is an agnostic system which is simply running, emitting and receiving events.
+The Conversation Broker's functions are shown below. You are responsible to make the below functions actually do things in your game. What you do is completely up to you; Yap is a fully game-agnostic system which is simply running on its own, emitting and receiving events.
 
-Conversation brokers can be coded in either C++ or Blueprint. Blueprint nodes are shown below.
+Conversation brokers can be coded in either C++ or Blueprint.
 
 ---
 ### OnConversationBegins
@@ -15,11 +15,17 @@ Conversation brokers can be coded in either C++ or Blueprint. Blueprint nodes ar
 
 Use this event to open a conversation pane.
 
+Inputs:
+ConversationName - an optional gameplay tag which can be used for any purpose in your game.
+
 ---
 ### OnConversationEnds
 ![image](https://github.com/user-attachments/assets/d7aded7a-97a9-4de6-8429-bc7c663ca034)
 
 Use this event to close a conversation pane.
+
+Inputs:
+ConversationName - an optional gameplay tag which can be used for any purpose in your game.
 
 ---
 ### OnDialogueBegins
