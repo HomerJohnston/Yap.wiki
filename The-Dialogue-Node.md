@@ -17,9 +17,9 @@ Switch between the two master modes by clicking on the button:
 
 ## Talk Mode - Sequencing Modes
 A Talk node has three sequencing modes.
-- **Play All**: attempts to play every fragment from top to bottom, executing the Out pin after every fragment has been tried.
-- **Select One**: attempts to play every fragment from top to bottom, executing the Out pin after a single successful fragment.
-- **Stop on failure**: attempts to play every fragment from top to bottom, executing the Out pin after a single failed fragment.
+- **Play All**: attempts to play every fragment from top to bottom in succession, executing the Out pin afterwards.
+- **Select One**: attempts to play every fragment from top to bottom, stopping and executing the Out pin after a single successful fragment.
+- **Stop on failure**: attempts to play every fragment from top to bottom, stopping and executing the Out pin after a single failed fragment.
 
 Click on the button to cycle the Talk sequencing mode:
 
@@ -29,4 +29,11 @@ Click on the button to cycle the Talk sequencing mode:
 
 ## Setting Fragment Data
 
-To set 
+### Speaker and Directed At
+Drag a Yap Character asset onto the main speaker widget to set the speaker. Optionally drag another Yap Character asset onto the smaller inset widget (invisible by default) to set it:
+
+### Dialogue and Title Text
+Click on the editable texts and type in contents. These are normal FText properties.
+
+### Child-Safe Data
+Click on the Baby button to enable child-safe data for the fragment. The main widget will always display normal (mature) content. ToolTips can display both the mature and child-safe content side-by-side. If you click on the text to edit it, two text editors will appear. Child-safe text will be on the bottom.
