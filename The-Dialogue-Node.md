@@ -36,4 +36,4 @@ Drag a Yap Character asset onto the main speaker widget to set the speaker. Opti
 Click on the editable texts and type in contents. These are normal FText properties.
 
 ### Child-Safe Data
-Click on the Baby button to enable child-safe data for the fragment. The main widget will always display normal (mature) content. ToolTips can display both the mature and child-safe content side-by-side. If you click on the text to edit it, two text editors will appear. Child-safe text will be on the bottom.
+Click on the child button to enable child-safe data for the fragment. The normal node will always display regular (mature) content. ToolTips can display both the mature and child-safe content side-by-side. If you click on the text fields to edit them with child-safe data enabled, two text editors will appear. The child-safe text will be on the bottom:
