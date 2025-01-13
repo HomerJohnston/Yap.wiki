@@ -1,19 +1,21 @@
 # Introduction
 The heart of Yap is the `Dialogue Node`. This node will define and play dialogue. A new dialogue node will look like this:
 
-![image](https://github.com/user-attachments/assets/201d7aad-1780-4d7e-8b96-96388fa7bc66)
+![image](https://github.com/user-attachments/assets/804ebd22-92e8-45c0-b8c2-42ee454959ab)
 
-# Fragments
-Individual pieces of dialogue are called "fragments". Each Dialogue Node can contain one or more fragments. Add more fragments by clicking on the **⊕** button or by clicking on separator lines:
+# Fragments & Bits
+Individual pieces of a dialogue node are called "fragments". Each Dialogue Node can contain one or more fragments. Add more fragments by clicking on the **+** button or by clicking on separator lines:
 
-![105df7ac6ede76d0fd79355c16c5fb69](https://github.com/user-attachments/assets/01edb053-601e-4d74-8871-97a630aa4995)
+![a0fcbd36b826705f616ff25da9ae14d0](https://github.com/user-attachments/assets/20935e75-2e3c-4f5e-8b82-3596b59ec382)
+
+_Note: the actual dialogue data (speech text, audio information, time settings, etc.) are stored inside of a Fragment in a struct called a Bit. These are not typically user-facing, but you will see them in the code._
 
 # Master Mode
 A Dialogue node has two master modes: **Talk** and **Player Prompt**. The Talk mode is used to simply play dialogue. The Player Prompt mode is used to display choices for the player and await a response. The Player Prompt mode removes the main output pin and replaces it with individual output pins on each fragment. 
 
-Switch between the two master modes by clicking on the button:
+Switch between the two master modes by clicking on the mode button:
 
-![image](https://github.com/user-attachments/assets/d6db4a6d-ff33-4a06-84ec-43f1ab8aeba0)
+![2bb18136e64847f34d38d6ba0d487dda](https://github.com/user-attachments/assets/0ddaaf38-e6f2-45bb-9476-93ac7e1304e5)
 
 ## Talk Mode - Sequencing Modes
 A Talk node has three sequencing modes.
@@ -23,14 +25,16 @@ A Talk node has three sequencing modes.
 
 Click on the button to cycle the Talk sequencing mode:
 
-![289c7c4261267c1850d4df7532dad387](https://github.com/user-attachments/assets/f475bc05-eb82-4e28-8289-07cd458f0f68)
+![69f25dc9d31bbe74f080995fdd5ff5e7](https://github.com/user-attachments/assets/a911009f-cb45-4d82-9488-04587697801e)
 
 # Other Controls
 
 ## Setting Fragment Data
 
-### Speaker and Directed At
-Drag a Yap Character asset onto the main speaker widget to set the speaker. Optionally drag another Yap Character asset onto the smaller inset widget (invisible by default) to set it:
+### Speaker Character & Directed At Character
+Drag a Yap Character asset onto the main speaker widget to set the speaker. Optionally, drag another Yap Character asset onto the smaller inset widget (invisible) to set a "directed at" character:
+
+
 
 ### Dialogue and Title Text
 Click on the editable texts and type in contents. These are normal FText properties.
