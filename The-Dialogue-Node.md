@@ -1,5 +1,5 @@
 # Introduction
-![image](https://github.com/user-attachments/assets/c35e0ac7-eeb4-4cd2-9d2d-653f42440672)
+![image](https://github.com/user-attachments/assets/083280d5-7406-483d-8b9e-44d624d387c9)
 
 The heart of Yap is the `Dialogue Node`. This node will define and play speech. A new dialogue node will look like this.
 
@@ -21,10 +21,10 @@ A Dialogue node has two master modes: **Talk** and **Player Prompt**. The Talk m
 
 &nbsp;
 
-### Talk Mode - Sequencing Modes
-![69f25dc9d31bbe74f080995fdd5ff5e7](https://github.com/user-attachments/assets/a911009f-cb45-4d82-9488-04587697801e)
+### Talk Mode - Sequence Method
+![ToggleTalkSequencing](https://github.com/user-attachments/assets/b1c0d515-b69c-4b49-abf2-468ce42e2fb7)
 
-Click on the button to cycle the Talk sequencing mode. A Talk node has three sequencing modes:
+Click on the button to cycle the Talk sequencing method. A Talk node has three sequencing methods:
 - **Play All**: attempts to play every fragment from top to bottom in succession, executing the Out pin afterwards.
 - **Select One**: attempts to play every fragment from top to bottom, stopping and executing the Out pin after a single successful fragment.
 - **Stop on failure**: attempts to play every fragment from top to bottom, stopping and executing the Out pin after a single failed fragment.
@@ -36,10 +36,10 @@ Click on the button to cycle the Talk sequencing mode. A Talk node has three seq
 ## Setting Fragment Data
 
 ### Speaker Character & Directed At Character
-Drag a Yap Character asset onto the main speaker widget to set the speaker. Optionally, drag another Yap Character asset onto the smaller inset widget (invisible) to set a "directed at" character:
+Drag a Yap Character asset onto the main speaker widget to set the speaker. Optionally, drag another Yap Character asset onto the smaller inset widget (invisible) to set a "directed at" character.
 
 ### Dialogue and Title Text
-Click on the editable texts and type in contents. These are normal FText properties.
+Click on the text area to bring up the dialogue editor.
 
 ### Child-Safe Data
 Click on the child button to enable child-safe data for the fragment. The normal node will always display regular (mature) content. ToolTips can display both the mature and child-safe content side-by-side. If you click on the text fields to edit them with child-safe data enabled, two text editors will appear. The child-safe text will be on the bottom:
