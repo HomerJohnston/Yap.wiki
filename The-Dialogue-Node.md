@@ -35,11 +35,34 @@ Click on the button to cycle the Talk sequencing method. A Talk node has three s
 
 ## Setting Fragment Data
 
-### Speaker Character & Directed At Character
-Drag a Yap Character asset onto the main speaker widget to set the speaker. Optionally, drag another Yap Character asset onto the smaller inset widget (invisible) to set a "directed at" character.
+### Character Settings
+![SettingCharacters](https://github.com/user-attachments/assets/1013d27d-94e0-49aa-a263-3cb0cd123bed)
 
-### Dialogue and Title Text
-Click on the text area to bring up the dialogue editor.
+- Click on the speaker button, or drag a Yap Character asset onto the speaker button, to set the speaker. 
+- Optionally, do the same for the smaller invisible inset "Directed At" widget to set a "directed at" character.
+- Select a mood for the speaker using the combo-button.
+
+&nbsp;
+
+### Dialogue Settings
+![DialogueEditing](https://github.com/user-attachments/assets/5447ed6a-b1b1-4cc9-975d-75008338a079)
+
+- Click on the text area to bring up the dialogue editor.
+- Enter speech text, title text (e.g. for player prompt menu entries), and adjust time settings if needed.
+- Note that "text time" is estimated based on the word count of the dialogue.
+- Green Defaults icons mean that time preferences from project settings will be used.
+- Pale colored icons indicate which method will actually be used (audio asset time, text time, or manual time).
+
+&nbsp;
 
 ### Child-Safe Data
-Click on the child button to enable child-safe data for the fragment. The normal node will always display regular (mature) content. ToolTips can display both the mature and child-safe content side-by-side. If you click on the text fields to edit them with child-safe data enabled, two text editors will appear. The child-safe text will be on the bottom:
+![ChildSafe](https://github.com/user-attachments/assets/34ceb33a-cb10-4466-86d4-f031c34b0241)
+
+Click on the baby button to enable child-safe data for the fragment. Any dialogue elements are set but do not have child-safe data, they will be highlighted in red. The node will always show regular (mature) dialogue at edit-time. If you click on the text area with child-safe data enabled, two text editors will appear. 
+
+&nbsp;
+
+### Audio
+![SettingAudio](https://github.com/user-attachments/assets/95c926e7-5f4b-4d1c-ac94-34b3049bb092)
+
+When audio is set *or* when project settings require audio assets, a triangular corner icon will appear on the text area. The triangle will be colored when there is a problem (either project settings require audio and none is set, or child-safe data is required but is not set).
