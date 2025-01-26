@@ -1,21 +1,21 @@
 # Introduction
-![image](https://github.com/user-attachments/assets/804ebd22-92e8-45c0-b8c2-42ee454959ab)
+![image](https://github.com/user-attachments/assets/c35e0ac7-eeb4-4cd2-9d2d-653f42440672)
 
 The heart of Yap is the `Dialogue Node`. This node will define and play speech. A new dialogue node will look like this.
 
 &nbsp;
 
 # Fragments & Bits
-![a0fcbd36b826705f616ff25da9ae14d0](https://github.com/user-attachments/assets/20935e75-2e3c-4f5e-8b82-3596b59ec382)
+![AddFragments](https://github.com/user-attachments/assets/0b3090e9-1e62-44d7-9a73-82225cb7fd2f)
 
-Individual pieces of a dialogue node are called "fragments". Each Dialogue Node can contain one or more fragments. Add more fragments by clicking on the **+** button or by clicking on separator lines:
+Individual pieces of a dialogue node are called "fragments". Each Dialogue Node can contain one or more fragments. Add more fragments by clicking on the **+** button or by clicking on separator lines.
 
-The actual dialogue data (speech text, audio information, time settings, etc.) are stored inside of a Fragment, in a struct called a Bit. These are not typically user-facing, but you may see them if inspecting the code.
+The actual dialogue data (speech text, audio information, time settings, etc.) are stored inside of a Fragment in a struct called a Bit. The fragment stores other data such as run counts & limits, the fragment's tag, and entry conditions.
 
 &nbsp;
 
 # Master Mode
-![2bb18136e64847f34d38d6ba0d487dda](https://github.com/user-attachments/assets/0ddaaf38-e6f2-45bb-9476-93ac7e1304e5)
+![ToggleMasterMode](https://github.com/user-attachments/assets/cc551ec8-89a5-4d69-863e-60a7ab01dde1)
 
 A Dialogue node has two master modes: **Talk** and **Player Prompt**. The Talk mode is used to simply play dialogue. The Player Prompt mode is used to display choices for the player and await a response. The Player Prompt mode removes the main output pin and replaces it with individual output pins on each fragment. Switch between the two master modes by clicking on the mode button.
 
