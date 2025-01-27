@@ -1,3 +1,5 @@
+### Introduction
+
 This page offers generic high-level instructions on how to make Yap work in your project.
 
 &nbsp;
@@ -13,22 +15,39 @@ This page offers generic high-level instructions on how to make Yap work in your
 ---
 ### Create a Yap Broker
 
-> [!Note]
-> _Making a Yap Broker is optional, but will be required to use some of Yap's features, such as child-safe text or 3rd party audio engines._
-- Create a new Blueprint inheriting from `UYapBroker`.
-- Override any of its functions you need (you may not need any of them!)
+- Create a new class or blueprint inheriting from `UYapBroker`.
+- Override any of its functions that interest you (see the tooltips for further explanation).
 - Open Project Settings, go to `Yap`, and assign your broker class under the `Core` category.
+
+> [!Note]
+> _Making a Yap Broker is optional, but will be required to use some of Yap's features such as child-safe text or interfacing with 3rd party audio engines._
+
+> [!Tip]
+> _Some of the broker's functions exist only to help work around unusual use-cases only. You may never need to implement all of them._
+
+&nbsp;
+
+![image](https://github.com/user-attachments/assets/7163ff0b-f625-4f9e-98e5-c1366da4e956)
 
 &nbsp;
 
 ---
 ### Create a Conversation Handler
 
-> [!NOTE]
-> _The way you implement Conversation Handlers may vary wildly, depending on your project and your game's architecture. This quick-start assumes you have nothing, and offers one possible way to use Yap._
 - Create one or more widget blueprints capable of displaying speech text.
 - Apply the Conversation Handler interface to the blueprint.
 - Implement the interface events, and make them run your UI.
+
+> [!NOTE]
+> _The way you implement Conversation Handlers may vary wildly, depending on your project and your game's architecture. This quick-start assumes you have nothing, and offers one possible way to use Yap._
+
+![image](https://github.com/user-attachments/assets/f83cadd3-2316-4358-854a-0995bfd29fa6)
+
+In this image I have applied a Conversation Handler interface to a widget blueprint. The widget blueprint represents an all-encompassing conversation UI to display chat text. When possible, it is recommended to pass the data input (`In` data pin) into a function and use a macro to cleanly assign all of the input data to local vars. Some of the conversation handlers have lots of input data and trying to pull all of it from the red event node may be very messy. 
+
+As a partial example, here's a portion of the OnSpeakingBegins function from the above screenshot. Ultimately, your game will be responsible to take Yap's output data (which is just dialogue information - speaker info, text info, etc.) and run your own UI, sounds, conversation logging, etc., however you need to.
+
+![image](https://github.com/user-attachments/assets/2b7b6291-ef4b-4d1e-b6f8-b306a84d2881)
 
 ---
 ### Register your Conversation Handler with Yap
