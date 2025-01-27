@@ -1,1 +1,3 @@
-For your game to respond to Yap, something needs to implement the Yap `Conversation Handler Interface` (`IYapConversationHandler`) and register itself to the Yap Subsystem in the world.
+For your game to respond to Yap, something needs to implement the _Yap Conversation Handler Interface_ `IYapConversationHandler` and register itself to the Yap Subsystem in the playing world.
+
+There is no specific way you need to use Yap; you can have one, or multiple, conversation handlers. You can turn any UObject into a conversation handler. As Yap runs, it will emit events such as "Conversation Opened" and "Speaking Begins", and your handler(s) will be responsible to make things happen in your game such as spawning a conversation panel UI, setting speech text bubbles, and playing speech audio. Yap is **completely** agnostic, and performs no game-specific function for you.
