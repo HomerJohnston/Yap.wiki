@@ -103,7 +103,7 @@ Yap includes a bespoke "typable" tag editor. This automatically adds and removes
 ### Progression Settings
 ![ProgressionSettings](https://github.com/user-attachments/assets/5e62e997-10fd-4969-9929-8b5177b60445)
 
-Fragments contain two boolean settings: `bSkippable, and `bAutoAdvance`. Fragments which are skippable may be interrupted, which will instantly advance through both the speaking time and the padding time while executing all normal system callbacks as if the had ran in full. Fragments which are auto-advanceable will continue on to the next fragment automatically after any padding time is complete.
+Fragments contain two boolean settings: `bSkippable`, and `bAutoAdvance`. Skipping a fragment will instantly advance through both the speaking time and the padding time, while still executing all normal system callbacks as if they had ran in full. Fragments which are auto-advanceable will run the next fragment (or output pin if it's the last fragment) automatically after any padding time is complete.
 
 &nbsp;
 
@@ -111,4 +111,4 @@ Fragments contain two boolean settings: `bSkippable, and `bAutoAdvance`. Fragmen
 ### Speech Start / Stop Pins
 ![StartEndPins](https://github.com/user-attachments/assets/6776fbf8-7a55-453a-b306-5447b85a597d)
 
-Every fragment has two hidden pins that will be executed when speaking begins and finishes. Click on the buttons to turn these pins on (this is a small graph optimization; pin objects are expensive to refresh). Any unconnected pins will be red, and will be destroyed automatically when you save the graph.
+Every fragment has two hidden pins that can be executed when speaking begins and finishes (before padding time starts). Click on the buttons to turn these pins on (this behavior is a small graph optimization; pin objects are expensive to refresh). Any unconnected pins will be red, and will be destroyed automatically when you save the graph.
