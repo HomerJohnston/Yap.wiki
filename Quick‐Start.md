@@ -23,7 +23,7 @@ This page offers generic high-level instructions on how to make Yap work in your
 > _Making a Yap Broker is required, however, you may not need to implement anything on it. You will, however, be required to implement some of its functions if you want to use specific Yap features, like child-safe text or interfacing with 3rd party audio engines._
 
 > [!Tip]
-> _Most of the broker's functions exist only to allow you to resolve unusual use-cases only. You may never need to implement all of them. You should try using Yap without implementing or overriding any of them first!_
+> _You should try using Yap without implementing or overriding any of the broker's functions first!_
 
 &nbsp;
 
