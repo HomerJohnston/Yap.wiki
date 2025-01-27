@@ -20,7 +20,7 @@ This page offers generic high-level instructions on how to make Yap work in your
 - Open Project Settings, go to `Yap`, and assign your broker class under the `Core` category.
 
 > [!Note]
-> _Making a Yap Broker is optional, but will be required to use some of Yap's features such as child-safe text or interfacing with 3rd party audio engines._
+> _Making a Yap Broker is required, however, you may not need to implement anything on it. You will, however, be required to implement some of its functions if you want to use specific Yap features, like child-safe text or interfacing with 3rd party audio engines._
 
 > [!Tip]
 > _Most of the broker's functions exist only to allow you to resolve unusual use-cases only. You may never need to implement all of them. You should try using Yap without implementing or overriding any of them first!_
