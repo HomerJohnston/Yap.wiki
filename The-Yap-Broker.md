@@ -11,41 +11,41 @@ The Broker's main functions are listed below. Additional functions may be added 
 &nbsp;
 
 ---
-### Initialize
+### ❖ Initialize
 
 This is a function in which you can run any system initialization logic you want. If you do not have any dialogue system existing you might choose to have your Yap Broker spawn and hide your conversation UI here.
 
 &nbsp;
 
 ---
-### Use Mature Dialogue
+### ❖ Use Mature Dialogue
 
 If your game uses mature and child-safe dialogue, you will need to override this function to read and return the current setting from your game.
 
 &nbsp;
 
 ---
-### Calculate Word Count
+### ❖ Calculate Word Count
 
 This is an optional function you can use if you want to override how Yap calculates the word count of dialogue text. This can help you control the speech time of each dialogue fragment. The default implementation may work well for English, and similar worded languages, but might not work well for all languages.
 
 &nbsp;
 
 ---
-### Get Playback Speed
+### ❖ Get Playback Speed
 
 If your game has settings to adjust the speed of speech playback, you will need to override this function to read and return the current setting from your game.
 
 &nbsp;
 
 ---
-### Get Audio Asset Duration
+### ❖ Get Audio Asset Duration
 
 If your game uses a third-party audio system like Wwise or FMod and you are using dialogue audio, you will need to override this function to read and return the length of a given audio asset. The default implementation attempts to read the audio asset as an Unreal `USoundBase` asset.
 
 &nbsp;
 
 ---
-### Preview Audio Asset
+### ❖ Preview Audio Asset
 
 If your game uses a third-party audio system like Wwise or FMod and you are using dialogue audio, you can optionally override this function to tell Yap how to play audio assets within the editor for preview purposes.
