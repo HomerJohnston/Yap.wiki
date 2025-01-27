@@ -33,5 +33,5 @@ This page offers generic high-level instructions on how to make Yap work in your
 ---
 ### Register your Conversation Handler with Yap
 
-- Using your Yap Broker (if you made one) or any other class, get the Yap Subsystem (world subsystem) and call `Register Conversation Handler` with your conversation handler object.
+- By any means you prefer, create an instance of your class that implements `IYapConversationHandler`, get the Yap Subsystem (world subsystem), and call `Register Conversation Handler` with your conversation handler object.
 - If you don't have an easy way to instantiate and register your conversation handler already, you might consider using your Yap Broker class to contain and manage it. The Yap Broker contains an `Initialize` function in which you can do anything you want, such as creating your conversation handler and registering it to the Yap Subsystem.
