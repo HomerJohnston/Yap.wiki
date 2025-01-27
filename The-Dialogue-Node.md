@@ -71,6 +71,10 @@ Click on the baby button to enable child-safe data for the fragment. Any dialogu
 
 When audio is set *or* when project settings require audio assets, a triangular corner icon will appear on the text area. The triangle will be colored when there is a problem (either project settings require audio and none is set, or child-safe data is required but is not set).
 
+![AudioDragDrop](https://github.com/user-attachments/assets/f13f6b0c-61ea-4db1-aa9f-2e05a4ca35f2)
+
+You can also drag audio assets from your content browser onto the node. Drag them onto the main text area to assign them to normal mature speech, drag them onto the child-safe button to assign them to child-safe speech.
+
 &nbsp;
 
 ---
