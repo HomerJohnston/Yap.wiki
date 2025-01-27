@@ -4,9 +4,9 @@ This page offers generic high-level instructions on how to make Yap work in your
 
 ---
 ### Prerequisites
-- Unreal 5.4 or later
-- Gameplay Tags enabled in your project
-- FlowGraph plugin installed in your project
+- Unreal 5.4 or later.
+- Gameplay Tags enabled in your project.
+- FlowGraph plugin installed and enabled in your project.
 
 &nbsp;
 
