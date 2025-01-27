@@ -61,7 +61,9 @@ Click on the button to cycle the Talk sequencing method. A Talk node has three s
 ### Child-Safe Data
 ![ChildSafe](https://github.com/user-attachments/assets/34ceb33a-cb10-4466-86d4-f031c34b0241)
 
-Click on the baby button to enable child-safe data for the fragment. Any dialogue elements are set but do not have child-safe data, they will be highlighted in red. The node will always show regular (mature) dialogue at edit-time. If you click on the text area with child-safe data enabled, two text editors will appear. 
+Click on the baby button to enable child-safe data for the fragment. Any dialogue elements which are set but do not have child-safe data will be highlighted in red. If you click on the text area with child-safe data enabled, two dialogue editors will appear, side-by-side. 
+
+The graph node will always show regular mature dialogue at edit-time. During play, it will show whatever your game is set to use, as determined by your Yap Broker.
 
 &nbsp;
 
