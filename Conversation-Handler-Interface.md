@@ -1,0 +1,1 @@
+For your game to respond to Yap, something needs to implement the Yap `Conversation Handler Interface` (`IYapConversationHandler`) and register itself to the Yap Subsystem in the world.
