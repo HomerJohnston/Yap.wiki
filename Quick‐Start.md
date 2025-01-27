@@ -49,8 +49,16 @@ As a partial example, here's a portion of the OnSpeakingBegins function from the
 
 ![image](https://github.com/user-attachments/assets/2b7b6291-ef4b-4d1e-b6f8-b306a84d2881)
 
+&nbsp;
+
 ---
 ### Register your Conversation Handler with Yap
 
 - By any means you prefer, create an instance of your class that implements `IYapConversationHandler`, get the Yap Subsystem (world subsystem), and call `Register Conversation Handler` with your conversation handler object.
 - If you don't have an easy way to instantiate and register your conversation handler already, you might consider using your Yap Broker class to contain and manage it. The Yap Broker contains an `Initialize` function in which you can do anything you want, such as creating your conversation handler and registering it to the Yap Subsystem.
+
+As an example, in the image below I've decided to simply use my Yap Broker to handle my game's conversation UI. In the Initialize event I create a conversation panel widget, which itself implements `IYapConversationHandler`, and then register it to my Yap Subsystem.
+
+&nbsp;
+
+![image](https://github.com/user-attachments/assets/bdd86f4a-fb73-4545-bd31-2752efeb9c14)
