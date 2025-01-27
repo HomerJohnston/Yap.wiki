@@ -13,7 +13,7 @@ The Broker's main functions are listed below. Additional functions may be added 
 ---
 ### ❖ Initialize
 
-This is a function in which you can run any system initialization logic you want. If you do not have any dialogue system existing you might choose to have your Yap Broker spawn and hide your conversation UI here.
+This is a function in which you can run any system initialization logic you want. If you do not have any dialogue system existing you might choose to have your Yap Broker spawn and hide your conversation UI here. This function does nothing by default.
 
 &nbsp;
 
