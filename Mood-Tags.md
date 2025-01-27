@@ -1,3 +1,5 @@
+### Introduction
+
 Yap supports the use of optional "mood tags". These are simple gameplay tags that are supplied along with dialogue events. As of this writing, only one tag is stored per fragment. Your game can use mood tags however you wish; the original intent is to select different character portrait images, or to control character animations or behavior during dialogue.
 
 Yap comes with 15 generic mood tags pre-set as default.
