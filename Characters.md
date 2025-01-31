@@ -17,3 +17,4 @@ With these in-place, you can locate your character component easily with the Yap
 
 ![image](https://github.com/user-attachments/assets/294732c7-c8dc-4930-b7a5-afbc39860d2d)
 
+// TODO - custom K2 node which returns the actor instead of only the component?
